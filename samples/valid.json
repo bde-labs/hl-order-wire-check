@@ -1,0 +1,90 @@
+{
+  "now_ms": 1700000000000,
+  "signers": {
+    "demo": []
+  },
+  "requests": [
+    {
+      "id": "req-order",
+      "signer": "demo",
+      "action": {
+        "type": "order",
+        "orders": [
+          {
+            "a": 0,
+            "b": true,
+            "p": "123.4",
+            "s": "1.001",
+            "r": false,
+            "t": {
+              "limit": {
+                "tif": "Alo"
+              }
+            }
+          }
+        ],
+        "grouping": "na"
+      },
+      "nonce": 1700000000001
+    },
+    {
+      "id": "req-cancel",
+      "signer": "demo",
+      "action": {
+        "type": "cancel",
+        "cancels": [
+          {
+            "a": 0,
+            "o": 1
+          }
+        ],
+        "f": true
+      },
+      "nonce": 1700000000002
+    },
+    {
+      "id": "req-cancel-cloid",
+      "signer": "demo",
+      "action": {
+        "type": "cancelByCloid",
+        "cancels": [
+          {
+            "asset": 10000,
+            "cloid": "0x11111111111111111111111111111111"
+          }
+        ]
+      },
+      "nonce": 1700000000003
+    },
+    {
+      "id": "req-modify",
+      "signer": "demo",
+      "action": {
+        "type": "modify",
+        "oid": 1,
+        "order": {
+          "a": 0,
+          "b": true,
+          "p": "123.4",
+          "s": "1.001",
+          "r": false,
+          "t": {
+            "limit": {
+              "tif": "Alo"
+            }
+          }
+        }
+      },
+      "nonce": 1700000000004
+    },
+    {
+      "id": "req-schedule",
+      "signer": "demo",
+      "action": {
+        "type": "scheduleCancel",
+        "time": 1700000005000
+      },
+      "nonce": 1700000000005
+    }
+  ]
+}

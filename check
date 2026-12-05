@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+export PYTHONDONTWRITEBYTECODE=1
+cd "$(dirname "$0")"
+python3 -B -m unittest discover -s tests -v
+python3 -B -m hl_order_wire_check --meta samples/meta.json samples/valid.json
+if python3 -B -m hl_order_wire_check --meta samples/meta.json samples/bad.json; then exit 1; else test "$?" -eq 1; fi
+python3 -B -m hl_order_wire_check --json --meta samples/meta.json samples/valid.json
+if python3 -B -m hl_order_wire_check --meta tests/fixtures/bad-meta.json samples/valid.json; then exit 1; else test "$?" -eq 2; fi
+if find . -type d -name __pycache__ -print -quit | grep -q .; then exit 1; fi

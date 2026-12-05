@@ -1,0 +1,18 @@
+{
+  "perps": [
+    {
+      "name": "AAA",
+      "szDecimals": 3
+    },
+    {
+      "name": "BBB",
+      "szDecimals": 1
+    }
+  ],
+  "spot": [
+    {
+      "name": "SPOT1/USDC",
+      "szDecimals": 2
+    }
+  ]
+}
