@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hl-order-wire-check"
+version = "0.1.0"
+description = "Offline checker for unsigned exchange order wire envelopes, price and size grids, flags, and nonce windows."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["order-wire", "exchange", "perps", "spot", "nonce", "validation", "cli", "offline"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+hl-order-wire-check = "hl_order_wire_check.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/hl-order-wire-check"
+Repository = "https://github.com/bde-labs/hl-order-wire-check"
+Issues = "https://github.com/bde-labs/hl-order-wire-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["hl_order_wire_check*"]

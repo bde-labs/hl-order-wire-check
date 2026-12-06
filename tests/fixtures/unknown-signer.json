@@ -1,0 +1,14 @@
+{
+  "now_ms": 1700000000000,
+  "signers": {},
+  "requests": [
+    {
+      "id": "x",
+      "signer": "demo",
+      "action": {
+        "type": "scheduleCancel"
+      },
+      "nonce": 1700000000000
+    }
+  ]
+}
